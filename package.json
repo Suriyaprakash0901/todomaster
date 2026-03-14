@@ -1,0 +1,28 @@
+{
+  "name": "todomaster",
+  "version": "1.0.0",
+  "description": "Testing of Automation",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "serve": "npx serve app -p 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Suriyaprakash0901/todomaster.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Suriyaprakash0901/todomaster/issues"
+  },
+  "homepage": "https://github.com/Suriyaprakash0901/todomaster#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "dotenv": "^17.3.1"
+  }
+}
